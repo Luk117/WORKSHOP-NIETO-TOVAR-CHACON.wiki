@@ -12,8 +12,8 @@ Pagina 3 - Conclusiones y referencias
 
 # Integrantes
 
-Lukas Nieto
-Mariana Chacon
-Jose Tovar
+* Lukas Nieto
+* Mariana Chacon
+* Jose Tovar
 
 
